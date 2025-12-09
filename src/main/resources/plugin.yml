@@ -1,0 +1,22 @@
+name: bedwarsms
+version: '1.0'
+main: org.vahangev.bedwarsms.BedWarsMS
+api-version: '1.21'
+authors: [ VahanGev ]
+description: Bed Wars minigame plugin
+
+commands:
+  bedwars:
+    description: Main Bed Wars command
+    aliases: [bw, bedwar]
+  bedwarsadmin:
+    description: Bed Wars admin commands
+    aliases: [bwa, bwadmin]
+
+permissions:
+  bedwarsms.play:
+    description: Allows players to join Bed Wars games
+    default: true
+  bedwarsms.admin:
+    description: Allows admins to manage Bed Wars arenas
+    default: false
